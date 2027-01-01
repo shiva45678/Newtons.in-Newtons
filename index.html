@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Newtons — Intelligence for Healthcare</title>
+    <title>Newtons AI & Hospitals | Newtons AI & HMS — Clinical AI & Hospital Software</title>
     <meta name="description" content="Newtons AI & HMS unifies Clinical AI and Hospital Management Software at hms.newtons.in—choose Chat-Only for solo doctors (₹500/mo or ₹3,000/yr) or full AI + HMS with multiple staff (₹990/mo or ₹9,999/yr), plus 5 hospital centers.">
     <meta name="keywords" content="Newtons AI, Newtons AI & HMS, Newtons Hospitals, Hospital Management Software, Newtons HMS, AI Scribe, Clinical AI, Dr. Shiva Kolli, Nandigama, Madhira, Kanchikacherla, Jaggayyapeta, Chandarlapadu, Diabetes, CKD, Heart Failure">
     <meta name="author" content="Newtons AI & Hospitals">
@@ -12,7 +12,7 @@
     <link rel="alternate" type="text/plain" title="LLM Context" href="https://newtons.in/llms.txt">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Newtons AI & Hospitals | Clinical AI & Hospital Software">
+    <meta property="og:title" content="Newtons AI & Hospitals | Newtons AI & HMS — Clinical AI & Hospital Software">
     <meta property="og:description" content="Unified Clinical AI & HMS at hms.newtons.in—Chat-Only for solo doctors (₹500/mo) or AI + HMS with multiple staff (₹990/mo), plus 5 hospital centers.">
     <meta property="og:image" content="https://newtons.in/logo.png">
     <meta property="og:image:alt" content="Newtons AI & Hospitals Logo">
@@ -23,7 +23,7 @@
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Newtons AI & Hospitals | Clinical AI & Hospital Software">
+    <meta name="twitter:title" content="Newtons AI & Hospitals | Newtons AI & HMS — Clinical AI & Hospital Software">
     <meta name="twitter:description" content="Unified Clinical AI & HMS at hms.newtons.in—Chat-Only for solo doctors (₹500/mo) or AI + HMS with multiple staff (₹990/mo), plus 5 hospital centers.">
     <meta name="twitter:image" content="https://newtons.in/logo.png">
     <meta name="twitter:image:alt" content="Newtons AI & Hospitals Logo">
@@ -391,6 +391,18 @@
         :focus-visible { outline: 1.5px solid var(--ink); outline-offset: 3px; }
         ::selection { background: var(--ink); color: var(--bg); }
 
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
         h1, h2, h3, .serif {
             font-family: var(--font-serif);
             font-weight: 400;
@@ -548,6 +560,9 @@
             letter-spacing: -0.032em;
             color: var(--ink);
             margin-bottom: 1.35rem;
+        }
+        .hero-title .hero-eyebrow {
+            margin-bottom: 1rem;
         }
         .hero-subtitle {
             font-size: clamp(1rem, 1.7vw, 1.15rem);
@@ -1350,8 +1365,8 @@
 
     <header id="main-header">
         <div class="container header-inner">
-            <a href="#hero" class="brand">
-                <img src="logo.png" alt="Newtons" width="24" height="24">
+            <a href="#hero" class="brand" aria-label="Newtons AI & Hospitals home">
+                <img src="logo.png" alt="Newtons AI & Hospitals" width="24" height="24">
                 <span>Newtons</span>
             </a>
 
@@ -1366,7 +1381,7 @@
                 <button class="icon-btn theme-toggle" type="button" aria-label="Toggle theme">
                     <i class="fa-solid fa-moon"></i>
                 </button>
-                <a href="https://hms.newtons.in" target="_blank" rel="noopener" class="btn btn-primary btn-sm header-cta">Open App</a>
+                <a href="https://hms.newtons.in" target="_blank" rel="noopener" class="btn btn-primary btn-sm header-cta" aria-label="Open Newtons AI & HMS">Open App</a>
                 <button class="icon-btn mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
                     <i class="fa-solid fa-bars"></i>
                 </button>
@@ -1378,7 +1393,7 @@
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
         <div class="mobile-nav-head">
             <span class="brand" style="font-size:1.2rem;">
-                <img src="logo.png" alt="Newtons" width="22" height="22">
+                <img src="logo.png" alt="Newtons AI & Hospitals" width="22" height="22">
                 <span>Newtons</span>
             </span>
             <button class="icon-btn close-menu" type="button" aria-label="Close menu">
@@ -1413,10 +1428,13 @@
         </div>
 
         <!-- HERO -->
-        <section id="hero">
+        <section id="hero" aria-label="Newtons AI and Hospitals overview">
             <div class="container hero-inner">
-                <span class="eyebrow">Newtons AI &amp; Hospitals</span>
-                <h1 class="hero-title">Intelligence for Healthcare</h1>
+                <h1 class="hero-title">
+                    <span class="eyebrow hero-eyebrow">Newtons AI &amp; Hospitals</span>
+                    <span class="sr-only"> — </span>
+                    Intelligence for Healthcare
+                </h1>
                 <p class="hero-subtitle">Agentic hospital management software and clinical AI, built for solo clinicians and full medical centers.</p>
 
                 <div class="hero-actions">
@@ -1440,10 +1458,10 @@
         </section>
 
         <!-- PLATFORM -->
-        <section id="platform">
+        <section id="platform" aria-label="Newtons AI and HMS platform">
             <div class="container platform-split">
                 <div class="platform-lead">
-                    <span class="eyebrow">Platform</span>
+                    <span class="eyebrow">Newtons AI &amp; HMS</span>
                     <h2>One workspace for doctors and hospitals.</h2>
                     <p>Clinical decision support, AI Scribe, lab sync, and pharmacy billing unified at hms.newtons.in.</p>
                     <a href="https://hms.newtons.in" target="_blank" rel="noopener" class="text-link">
@@ -1463,7 +1481,7 @@
         </section>
 
         <!-- HOW IT WORKS -->
-        <section id="guide">
+        <section id="guide" aria-label="How Newtons AI and HMS works">
             <div class="container">
                 <div class="section-head">
                     <span class="eyebrow">Workflow</span>
@@ -1491,7 +1509,7 @@
         </section>
 
         <!-- PRICING -->
-        <section id="pricing">
+        <section id="pricing" aria-label="Newtons AI and HMS pricing">
             <div class="container">
                 <div class="section-head center">
                     <span class="eyebrow">Pricing</span>
@@ -1527,7 +1545,7 @@
                             <li>Auto pharmacy stock &amp; discharge billing</li>
                             <li>Automated insurance billing &amp; claims</li>
                         </ul>
-                        <a href="https://hms.newtons.in" target="_blank" rel="noopener" class="btn btn-primary">Start AI + HMS</a>
+                        <a href="https://hms.newtons.in" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Start Newtons AI + HMS">Start AI + HMS</a>
                     </div>
 
                     <div class="plan">
@@ -1548,7 +1566,7 @@
                             <li>Safe dosing &amp; interaction alerts</li>
                             <li>Unlimited queries for one doctor</li>
                         </ul>
-                        <a href="https://hms.newtons.in" target="_blank" rel="noopener" class="btn btn-outline">Start Chat-Only</a>
+                        <a href="https://hms.newtons.in" target="_blank" rel="noopener" class="btn btn-outline" aria-label="Start Newtons AI Chat-Only">Start Chat-Only</a>
                     </div>
                 </div>
 
@@ -1562,7 +1580,7 @@
         </section>
 
         <!-- CLINICAL CARE -->
-        <section id="specialties">
+        <section id="specialties" aria-label="Conditions treated at Newtons Hospitals">
             <div class="container">
                 <div class="section-head">
                     <span class="eyebrow">Clinical Care · Dr. Shiva Kolli</span>
@@ -1685,7 +1703,7 @@
                             <div class="focus-grid">
                                 <div class="focus-item"><strong>Unified Review</strong><span>Reconciling multiple diagnoses into one coherent plan.</span></div>
                                 <div class="focus-item"><strong>Preventive Focus</strong><span>Surveillance that catches deterioration early.</span></div>
-                                <div class="focus-item"><strong>Complex Diagnostics</strong><span>Structured clinical reasoning supported by AI.</span></div>
+                                <div class="focus-item"><strong>Complex Diagnostics</strong><span>Structured clinical reasoning supported by Newtons AI.</span></div>
                                 <div class="focus-item"><strong>Hospital Readiness</strong><span>Direct escalation across all five centers.</span></div>
                             </div>
                             <div class="spec-foot">
@@ -1699,7 +1717,7 @@
         </section>
 
         <!-- LOCATIONS -->
-        <section id="locations">
+        <section id="locations" aria-label="Newtons Hospitals locations">
             <div class="container">
                 <div class="loc-header">
                     <div>
@@ -1716,7 +1734,7 @@
                     <article class="branch-row" id="branch-nandigama">
                         <div>
                             <div class="br-name-line">
-                                <h3 class="br-name">Nandigama</h3>
+                                <h3 class="br-name"><span class="sr-only">Newtons Hospitals — </span>Nandigama<span class="sr-only"> Branch</span></h3>
                                 <span class="br-state">AP · Main</span>
                             </div>
                             <span class="br-dist" id="dist-nandigama"></span>
@@ -1731,7 +1749,7 @@
                     <article class="branch-row" id="branch-madhira">
                         <div>
                             <div class="br-name-line">
-                                <h3 class="br-name">Madhira</h3>
+                                <h3 class="br-name"><span class="sr-only">Newtons Hospitals — </span>Madhira<span class="sr-only"> Branch</span></h3>
                                 <span class="br-state">TS</span>
                             </div>
                             <span class="br-dist" id="dist-madhira"></span>
@@ -1746,7 +1764,7 @@
                     <article class="branch-row" id="branch-kanchikacherla">
                         <div>
                             <div class="br-name-line">
-                                <h3 class="br-name">Kanchikacherla</h3>
+                                <h3 class="br-name"><span class="sr-only">Newtons Hospitals — </span>Kanchikacherla<span class="sr-only"> Branch</span></h3>
                                 <span class="br-state">AP</span>
                             </div>
                             <span class="br-dist" id="dist-kanchikacherla"></span>
@@ -1761,7 +1779,7 @@
                     <article class="branch-row" id="branch-jaggayyapeta">
                         <div>
                             <div class="br-name-line">
-                                <h3 class="br-name">Jaggayyapeta</h3>
+                                <h3 class="br-name"><span class="sr-only">Newtons Hospitals — </span>Jaggayyapeta<span class="sr-only"> Branch</span></h3>
                                 <span class="br-state">AP</span>
                             </div>
                             <span class="br-dist" id="dist-jaggayyapeta"></span>
@@ -1776,7 +1794,7 @@
                     <article class="branch-row" id="branch-chandarlapadu">
                         <div>
                             <div class="br-name-line">
-                                <h3 class="br-name">Chandarlapadu</h3>
+                                <h3 class="br-name"><span class="sr-only">Newtons Hospitals — </span>Chandarlapadu<span class="sr-only"> Branch</span></h3>
                                 <span class="br-state">AP</span>
                             </div>
                             <span class="br-dist" id="dist-chandarlapadu"></span>
@@ -1797,7 +1815,7 @@
         </section>
 
         <!-- FAQ -->
-        <section id="faq">
+        <section id="faq" aria-label="Frequently asked questions">
             <div class="container faq-wrap">
                 <div class="section-head center">
                     <span class="eyebrow">FAQ</span>
@@ -1822,7 +1840,7 @@
         </section>
 
         <!-- DOWNLOAD -->
-        <section id="download">
+        <section id="download" aria-label="Download Newtons AI and HMS">
             <div class="container cta-inner">
                 <span class="eyebrow">Download</span>
                 <h2>Get Newtons AI &amp; HMS</h2>
@@ -1845,8 +1863,8 @@
             <div class="footer-grid">
                 <div>
                     <div class="footer-brand-name">
-                        <img src="logo.png" alt="Newtons" width="22" height="22">
-                        <span>Newtons</span>
+                        <img src="logo.png" alt="Newtons AI & Hospitals" width="22" height="22">
+                        <span>Newtons AI &amp; Hospitals</span>
                     </div>
                     <p class="footer-quote">"AI won't replace doctors. Doctors who use AI will replace those who don't."</p>
                     <div class="footer-contact">
@@ -1859,7 +1877,7 @@
                 <div class="footer-col">
                     <h4>Platform</h4>
                     <ul class="footer-links">
-                        <li><a href="https://hms.newtons.in" target="_blank" rel="noopener">AI &amp; HMS</a></li>
+                        <li><a href="https://hms.newtons.in" target="_blank" rel="noopener">Newtons AI &amp; HMS</a></li>
                         <li><a href="https://cms.newtons.in" target="_blank" rel="noopener">Newtons Clinic</a></li>
                         <li><a href="https://neetpg.newtons.in" target="_blank" rel="noopener">NeetPG / SS</a></li>
                         <li><a href="https://consents.newtons.in" target="_blank" rel="noopener">Consent Forms</a></li>
