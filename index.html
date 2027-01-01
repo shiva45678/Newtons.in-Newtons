@@ -342,7 +342,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 
     <style>
-        /* ========== HARVEY-INSPIRED PALETTE ========== */
+        /* ========== HARVEY-INSPIRED EDITORIAL PALETTE ========== */
         :root {
             --bg: #faf9f7;
             --surface: #ffffff;
@@ -490,13 +490,13 @@
             top: 0; left: 0; right: 0;
             height: var(--nav-h);
             z-index: 1000;
-            background: rgba(250, 249, 247, 0.9);
+            background: rgba(250, 249, 247, 0.92);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border-bottom: 1px solid transparent;
             transition: border-color 0.2s ease, background-color 0.2s ease;
         }
-        body.dark-theme header { background: rgba(12, 12, 11, 0.88); }
+        body.dark-theme header { background: rgba(12, 12, 11, 0.9); }
         header.scrolled { border-bottom-color: var(--line); }
 
         .header-inner {
@@ -511,24 +511,42 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            font-family: var(--font-serif);
-            font-size: 1.35rem;
-            font-weight: 500;
-            letter-spacing: -0.02em;
             color: var(--ink);
             flex-shrink: 0;
         }
         .brand img {
-            width: 24px;
-            height: 24px;
+            width: 26px;
+            height: 26px;
             border-radius: 4px;
             object-fit: contain;
+            flex-shrink: 0;
+        }
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.05;
+        }
+        .brand-name {
+            font-family: var(--font-serif);
+            font-size: 1.28rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: var(--ink);
+        }
+        .brand-sub {
+            font-family: var(--font-sans);
+            font-size: 0.62rem;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--ink-subtle);
+            margin-top: 2px;
         }
 
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 1.75rem;
+            gap: 2rem;
             list-style: none;
         }
         .nav-links a {
@@ -583,7 +601,7 @@
         .hero-subtitle {
             font-size: clamp(1rem, 1.7vw, 1.15rem);
             color: var(--ink-muted);
-            max-width: 500px;
+            max-width: 480px;
             margin: 0 auto 2.5rem;
             line-height: 1.55;
             font-weight: 400;
@@ -1036,9 +1054,9 @@
         }
         .meta-row {
             display: grid;
-            grid-template-columns: 11.5rem 1fr;
+            grid-template-columns: 10.5rem 1fr;
             gap: 1rem;
-            padding: 1rem 0;
+            padding: 1.05rem 0;
             border-bottom: 1px solid var(--line);
             align-items: baseline;
         }
@@ -1055,17 +1073,17 @@
             line-height: 1.5;
         }
         .sub-block {
-            margin-top: clamp(3.5rem, 6vw, 5rem);
+            margin-top: clamp(4rem, 7vw, 5.5rem);
         }
         .sub-block-head {
-            margin-bottom: 1.75rem;
+            margin-bottom: 2rem;
         }
         .sub-block-head h3 {
-            font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+            font-size: clamp(1.5rem, 2.5vw, 1.95rem);
         }
         .sub-block-head p {
             margin-top: 0.45rem;
-            font-size: 0.92rem;
+            font-size: 0.94rem;
         }
         .legal-list {
             border-top: 1px solid var(--line);
@@ -1076,13 +1094,13 @@
         .legal-item summary {
             list-style: none;
             cursor: pointer;
-            padding: 1.2rem 0;
+            padding: 1.25rem 0;
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 1.5rem;
             font-family: var(--font-serif);
-            font-size: 1.22rem;
+            font-size: 1.25rem;
             font-weight: 400;
             color: var(--ink);
             line-height: 1.3;
@@ -1099,10 +1117,10 @@
         }
         .legal-item[open] summary::after { content: '−'; color: var(--ink); }
         .legal-body {
-            padding-bottom: 1.4rem;
-            font-size: 0.91rem;
+            padding-bottom: 1.45rem;
+            font-size: 0.92rem;
             color: var(--ink-muted);
-            max-width: 72ch;
+            max-width: 68ch;
             line-height: 1.65;
         }
         .legal-body p + p { margin-top: 0.7rem; }
@@ -1184,21 +1202,11 @@
             grid-template-columns: 1.5fr 1fr 0.85fr 1fr;
             gap: 2.5rem;
         }
-        .footer-brand-name {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            font-family: var(--font-serif);
-            font-size: 1.3rem;
-            color: var(--footer-ink);
-            margin-bottom: 0.85rem;
+        .footer-brand {
+            margin-bottom: 1rem;
         }
-        .footer-brand-name img {
-            width: 22px;
-            height: 22px;
-            border-radius: 4px;
-            object-fit: contain;
-        }
+        .footer-brand .brand-name { color: var(--footer-ink); }
+        .footer-brand .brand-sub { color: var(--footer-muted); }
         .footer-quote {
             font-family: var(--font-serif);
             font-style: italic;
@@ -1259,12 +1267,8 @@
             flex-wrap: wrap;
             gap: 0.5rem 1.25rem;
         }
-        .footer-legal-inline a {
-            color: var(--footer-muted);
-        }
-        .footer-legal-inline a:hover {
-            color: var(--footer-ink);
-        }
+        .footer-legal-inline a { color: var(--footer-muted); }
+        .footer-legal-inline a:hover { color: var(--footer-ink); }
 
         /* ========== MOBILE DRAWER ========== */
         .mobile-overlay {
@@ -1307,7 +1311,7 @@
             text-transform: uppercase;
             letter-spacing: 0.12em;
             color: var(--ink-subtle);
-            margin: 0.6rem 0 0.35rem;
+            margin: 0.5rem 0 0.3rem;
         }
         .mobile-nav-links { list-style: none; flex-grow: 1; }
         .mobile-nav-links a {
@@ -1489,14 +1493,17 @@
     <header id="main-header">
         <div class="container header-inner">
             <a href="#hero" class="brand" aria-label="Newtons AI & Hospitals home">
-                <img src="logo.png" alt="Newtons AI & Hospitals" width="24" height="24">
-                <span>Newtons AI &amp; Hospitals</span>
+                <img src="logo.png" alt="Newtons AI & Hospitals" width="26" height="26">
+                <span class="brand-text">
+                    <span class="brand-name">Newtons</span>
+                    <span class="brand-sub">AI &amp; Hospitals</span>
+                </span>
             </a>
 
             <ul class="nav-links">
                 <li><a href="#platform">Platform</a></li>
                 <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#specialties">Clinical Care</a></li>
+                <li><a href="#specialties">Care</a></li>
                 <li><a href="#locations">Locations</a></li>
                 <li><a href="#about">Company</a></li>
             </ul>
@@ -1505,7 +1512,7 @@
                 <button class="icon-btn theme-toggle" type="button" aria-label="Toggle theme">
                     <i class="fa-solid fa-moon"></i>
                 </button>
-                <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm header-cta">Open AI &amp; HMS</a>
+                <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm header-cta" aria-label="Open Newtons AI & HMS">Open App</a>
                 <button class="icon-btn mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
                     <i class="fa-solid fa-bars"></i>
                 </button>
@@ -1516,9 +1523,12 @@
     <div class="mobile-overlay"></div>
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
         <div class="mobile-nav-head">
-            <span class="brand" style="font-size:1.1rem;">
-                <img src="logo.png" alt="Newtons AI & Hospitals" width="22" height="22">
-                <span>Newtons AI &amp; Hospitals</span>
+            <span class="brand">
+                <img src="logo.png" alt="Newtons AI & Hospitals" width="24" height="24">
+                <span class="brand-text">
+                    <span class="brand-name" style="font-size:1.15rem;">Newtons</span>
+                    <span class="brand-sub" style="font-size:0.58rem;">AI &amp; Hospitals</span>
+                </span>
             </span>
             <button class="icon-btn close-menu" type="button" aria-label="Close menu">
                 <i class="fa-solid fa-xmark"></i>
@@ -1565,18 +1575,16 @@
                     <span class="sr-only"> — </span>
                     Intelligence for Healthcare
                 </h1>
-                <p class="hero-subtitle">Agentic hospital management software, clinical AI, and five chronic-care medical centers under one healthcare organization.</p>
+                <p class="hero-subtitle">Agentic hospital management software and clinical AI, built for solo clinicians and full medical centers.</p>
 
                 <div class="hero-actions">
                     <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Open Newtons AI &amp; HMS</a>
                     <a href="https://hospitals.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">Newtons Hospitals</a>
                 </div>
 
-                <div class="hero-secondary" aria-label="Other Newtons products">
+                <div class="hero-secondary">
                     <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer">Newtons Clinic</a>
                     <a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer">NeetPG / SS</a>
-                    <a href="https://consents.newtons.in" target="_blank" rel="noopener noreferrer">Consent Forms</a>
-                    <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer">Franchise &amp; Store</a>
                     <a href="#download">Download App</a>
                 </div>
 
@@ -1953,7 +1961,7 @@
                     <div class="platform-lead">
                         <span class="eyebrow">Company &amp; About</span>
                         <h2>Built by clinicians, for everyday healthcare.</h2>
-                        <p>Newtons AI &amp; Hospitals brings together clinical software and real-world patient care—operating five hospitals across Andhra Pradesh and Telangana alongside unified tools for doctors, clinics, pharmacies, and medical learners.</p>
+                        <p>Newtons AI &amp; Hospitals unites clinical software with real-world patient care across five centers in Andhra Pradesh and Telangana.</p>
                         <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="text-link">
                             Franchise &amp; Store <span aria-hidden="true">→</span>
                         </a>
@@ -1970,11 +1978,7 @@
                         </div>
                         <div class="meta-row">
                             <span class="meta-label">Primary Hub</span>
-                            <span class="meta-value">Kaalavakatta Road, Near KVR College, Nandigama, Andhra Pradesh 521185, India</span>
-                        </div>
-                        <div class="meta-row">
-                            <span class="meta-label">Product Suite</span>
-                            <span class="meta-value">AI &amp; HMS · Hospitals · Clinic · NeetPG / SS · Consent Forms · Store</span>
+                            <span class="meta-value">Kaalavakatta Road, Near KVR College, Nandigama, AP 521185, India</span>
                         </div>
                         <div class="meta-row">
                             <span class="meta-label">Languages</span>
@@ -1983,42 +1987,38 @@
                     </div>
                 </div>
 
-                <!-- Support -->
                 <div class="sub-block" id="support">
                     <div class="sub-block-head">
                         <span class="eyebrow">Support</span>
                         <h3>Contact &amp; help desk</h3>
-                        <p>Reach the right team directly for software onboarding, patient care, or partnerships.</p>
                     </div>
 
                     <div class="steps-row">
                         <div class="step">
                             <span class="step-idx">Software Support</span>
                             <h3>Technical &amp; Billing</h3>
-                            <p>Help with Newtons AI &amp; HMS onboarding, lab machine sync, subscriptions, account access, and data requests.</p>
+                            <p>Onboarding, lab machine sync, subscriptions, account access, and data requests.</p>
                             <a href="mailto:support@newtons.in" class="text-link">support@newtons.in →</a>
                         </div>
                         <div class="step">
                             <span class="step-idx">Patient Helpline</span>
                             <h3>Appointments &amp; Care</h3>
-                            <p>Central coordination for consultations, follow-ups, and branch directions across all five hospital centers.</p>
+                            <p>Consultations, follow-ups, and branch coordination across all five centers.</p>
                             <a href="tel:+916363111328" class="text-link nums">+91 63631 11328 →</a>
                         </div>
                         <div class="step">
-                            <span class="step-idx">Leadership &amp; Growth</span>
+                            <span class="step-idx">Leadership</span>
                             <h3>Demos &amp; Franchises</h3>
-                            <p>Live walkthroughs for hospitals, turnkey center partnerships, and institutional medical advisory inquiries.</p>
+                            <p>Hospital walkthroughs, turnkey center partnerships, and medical advisory.</p>
                             <button type="button" class="text-link" data-open-consult data-mode="hospital">Request advisory →</button>
                         </div>
                     </div>
                 </div>
 
-                <!-- Legal Information -->
                 <div class="sub-block" id="legal">
                     <div class="sub-block-head">
                         <span class="eyebrow">Legal Information</span>
                         <h3>Policies &amp; clinical notices</h3>
-                        <p>Clear disclosures covering data privacy, software terms, clinical safety, and subscription billing.</p>
                     </div>
 
                     <div class="legal-list">
@@ -2107,9 +2107,12 @@
         <div class="container">
             <div class="footer-grid">
                 <div>
-                    <div class="footer-brand-name">
-                        <img src="logo.png" alt="Newtons AI & Hospitals" width="22" height="22">
-                        <span>Newtons AI &amp; Hospitals</span>
+                    <div class="brand footer-brand">
+                        <img src="logo.png" alt="Newtons AI & Hospitals" width="26" height="26">
+                        <span class="brand-text">
+                            <span class="brand-name">Newtons</span>
+                            <span class="brand-sub">AI &amp; Hospitals</span>
+                        </span>
                     </div>
                     <p class="footer-quote">"AI won't replace doctors. Doctors who use AI will replace those who don't."</p>
                     <div class="footer-contact">
