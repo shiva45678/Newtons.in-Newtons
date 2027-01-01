@@ -510,16 +510,28 @@
         .brand {
             display: inline-flex;
             align-items: center;
-            gap: 10px;
+            gap: 11px;
             color: var(--ink);
             flex-shrink: 0;
         }
-        .brand img {
-            width: 26px;
-            height: 26px;
-            border-radius: 4px;
-            object-fit: contain;
+        .brand-mark {
+            width: 34px;
+            height: 34px;
+            border-radius: 7px;
+            overflow: hidden;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
             flex-shrink: 0;
+        }
+        .brand-mark img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: center;
+            transform: scale(1.4);
+            transform-origin: center;
         }
         .brand-text {
             display: inline-flex;
@@ -528,11 +540,13 @@
             gap: 0.45rem;
             line-height: 1;
             white-space: nowrap;
+            transform: translateY(-1px);
         }
         .brand-name {
             font-family: var(--font-serif);
-            font-size: 1.28rem;
+            font-size: 1.32rem;
             font-weight: 500;
+            line-height: 1;
             letter-spacing: -0.02em;
             color: var(--ink);
         }
@@ -540,6 +554,7 @@
             font-family: var(--font-sans);
             font-size: 0.62rem;
             font-weight: 500;
+            line-height: 1;
             letter-spacing: 0.08em;
             text-transform: uppercase;
             color: var(--ink-subtle);
@@ -1307,6 +1322,10 @@
             margin-bottom: 1rem;
             border-bottom: 1px solid var(--line);
         }
+        .mobile-nav-head .brand { gap: 9px; }
+        .mobile-nav-head .brand-mark { width: 30px; height: 30px; border-radius: 6px; }
+        .mobile-nav-head .brand-name { font-size: 1.15rem; }
+        .mobile-nav-head .brand-sub { font-size: 0.54rem; }
         .mobile-nav-label {
             font-size: 0.68rem;
             font-weight: 500;
@@ -1483,8 +1502,10 @@
             .footer-bottom { flex-direction: column; align-items: flex-start; }
         }
         @media (max-width: 520px) {
-            .brand-text { gap: 0.32rem; }
-            .brand-name { font-size: 1.15rem; }
+            .brand { gap: 9px; }
+            .brand-mark { width: 30px; height: 30px; border-radius: 6px; }
+            .brand-text { gap: 0.34rem; transform: translateY(-0.5px); }
+            .brand-name { font-size: 1.18rem; }
             .brand-sub { font-size: 0.56rem; letter-spacing: 0.06em; }
             .modal-card { padding: 1.5rem; }
             .modal-actions { grid-template-columns: 1fr; }
@@ -1498,7 +1519,9 @@
     <header id="main-header">
         <div class="container header-inner">
             <a href="#hero" class="brand" aria-label="Newtons AI & Hospitals home">
-                <img src="logo.png" alt="Newtons AI & Hospitals" width="26" height="26">
+                <span class="brand-mark">
+                    <img src="logo.png" alt="Newtons AI & Hospitals" width="34" height="34">
+                </span>
                 <span class="brand-text">
                     <span class="brand-name">Newtons</span>
                     <span class="brand-sub">AI &amp; Hospitals</span>
@@ -1529,10 +1552,12 @@
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
         <div class="mobile-nav-head">
             <span class="brand">
-                <img src="logo.png" alt="Newtons AI & Hospitals" width="22" height="22">
+                <span class="brand-mark">
+                    <img src="logo.png" alt="Newtons AI & Hospitals" width="30" height="30">
+                </span>
                 <span class="brand-text">
-                    <span class="brand-name" style="font-size:1.12rem;">Newtons</span>
-                    <span class="brand-sub" style="font-size:0.54rem;">AI &amp; Hospitals</span>
+                    <span class="brand-name">Newtons</span>
+                    <span class="brand-sub">AI &amp; Hospitals</span>
                 </span>
             </span>
             <button class="icon-btn close-menu" type="button" aria-label="Close menu">
@@ -2113,7 +2138,9 @@
             <div class="footer-grid">
                 <div>
                     <div class="brand footer-brand">
-                        <img src="logo.png" alt="Newtons AI & Hospitals" width="26" height="26">
+                        <span class="brand-mark">
+                            <img src="logo.png" alt="Newtons AI & Hospitals" width="34" height="34">
+                        </span>
                         <span class="brand-text">
                             <span class="brand-name">Newtons</span>
                             <span class="brand-sub">AI &amp; Hospitals</span>
